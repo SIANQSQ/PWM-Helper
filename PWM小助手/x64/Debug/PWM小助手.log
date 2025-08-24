@@ -1,0 +1,5 @@
+﻿  PWM小助手.cpp
+C:\Users\QSQ\Desktop\PWM小助手\PWM小助手.cpp(31,17): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\Users\QSQ\Desktop\PWM小助手\PWM小助手.cpp(32,17): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\Users\QSQ\Desktop\PWM小助手\PWM小助手.cpp(20,9): warning C4101: “CK_Psc”: 未引用的局部变量
+  PWM小助手.vcxproj -> C:\Users\QSQ\Desktop\PWM小助手\x64\Debug\PWM小助手.exe

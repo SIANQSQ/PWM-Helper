@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\QSQ\\Desktop\\PWM\u5C0F\u52A9\u624B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE39763B-B0B0-4251-B270-0CD52FD083CA}|PWM\u5C0F\u52A9\u624B.vcxproj|C:\\Users\\QSQ\\Desktop\\PWM\u5C0F\u52A9\u624B\\PWM\u5C0F\u52A9\u624B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EE39763B-B0B0-4251-B270-0CD52FD083CA}|PWM\u5C0F\u52A9\u624B.vcxproj|solutionrelative:PWM\u5C0F\u52A9\u624B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PWM\u5C0F\u52A9\u624B.cpp",
+              "DocumentMoniker": "C:\\Users\\QSQ\\Desktop\\PWM\u5C0F\u52A9\u624B\\PWM\u5C0F\u52A9\u624B.cpp",
+              "RelativeDocumentMoniker": "PWM\u5C0F\u52A9\u624B.cpp",
+              "ToolTip": "C:\\Users\\QSQ\\Desktop\\PWM\u5C0F\u52A9\u624B\\PWM\u5C0F\u52A9\u624B.cpp",
+              "RelativeToolTip": "PWM\u5C0F\u52A9\u624B.cpp",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAQwCsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-08-10T14:12:12.245Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
